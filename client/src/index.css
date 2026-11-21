@@ -1,0 +1,41 @@
+:root {
+  font-family: 'Lato', sans-serif;
+  color: #0b1014;
+  background: #f8f8f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-background: #f8f8f8;
+  --color-green: #abdd4f;
+  --color-green-dark: #4c8046;
+  --color-ink: #0b1014;
+  --color-muted: #657067;
+  --color-border: #e2e8de;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--color-green-dark);
+  outline-offset: 3px;
+}
