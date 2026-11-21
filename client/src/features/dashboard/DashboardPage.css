@@ -129,13 +129,6 @@
   line-height: 1.5;
 }
 
-.dashboard-footer {
-  padding-top: 18px;
-  border-top: 1px solid var(--color-border);
-  color: #738074;
-  font-size: 11px;
-}
-
 @media (max-width: 900px) {
   .setup-grid {
     grid-template-columns: 1fr;

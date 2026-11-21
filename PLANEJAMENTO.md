@@ -26,7 +26,7 @@
 | Fundo claro | Branco `#f8f8f8` |
 | Realces e ações | Verde `#abdd4f` |
 | Elementos de apoio e estados ativos | Verde escuro `#4c8046` |
-| Texto principal e contraste | Preto `#0b1014` |
+| Texto principal e contraste | Preto `#111111` |
 
 - **Títulos:** Montserrat.
 - **Descrições e texto corrido:** Lato.

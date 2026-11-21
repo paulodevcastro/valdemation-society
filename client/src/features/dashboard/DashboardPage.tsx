@@ -66,8 +66,6 @@ export function DashboardPage() {
           </article>
         ))}
       </div>
-
-      <footer className="dashboard-footer">React · Node.js · PostgreSQL</footer>
     </section>
   )
 }
