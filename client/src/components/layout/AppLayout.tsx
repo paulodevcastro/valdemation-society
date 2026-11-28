@@ -1,59 +1,50 @@
 import { useState } from 'react'
-import type { ReactNode } from 'react'
+import { NavLink, Outlet } from 'react-router-dom'
 import './AppLayout.css'
 
 const navigationItems = [
-  { label: 'Dashboard', isAvailable: true },
-  { label: 'Postagens', isAvailable: false },
-  { label: 'O Globo', isAvailable: false },
-  { label: 'Internautas', isAvailable: false },
-  { label: 'Sobre', isAvailable: false },
+  { label: 'Dashboard', to: '/admin' },
+  { label: 'Postagens', to: '/postagens' },
+  { label: 'Globo Histórico', to: '/globo' },
+  { label: 'Internautas', to: '/internatuas' },
+  { label: 'Sobre', to: '/sobre' },
 ]
 
-type AppLayoutProps = {
-  children: ReactNode
-}
-
-export function AppLayout({ children }: AppLayoutProps) {
+export function AppLayout() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
-  const renderNavigationItems = (onNavigate?: () => void) =>
-    navigationItems.map(({ label, isAvailable }, index) =>
-      isAvailable ? (
-        <a
-          className="navigation-link is-active"
-          href="#dashboard"
-          aria-current="page"
-          key={label}
-          onClick={onNavigate}
-        >
-          {label}
-        </a>
-      ) : (
-        <span
-          className="navigation-link is-disabled"
-          aria-disabled="true"
-          key={label}
-        >
-          {label}
-          {index > 0 && <span className="coming-soon">Em breve</span>}
-        </span>
-      ),
-    )
+  const renderNavigationItems = () =>
+    navigationItems.map(({ label, to }) => (
+      <NavLink
+        className={({ isActive }) =>
+          isActive ? 'navigation-link is-active' : 'navigation-link'
+        }
+        end
+        key={to}
+        onClick={() => setIsMobileMenuOpen(false)}
+        to={to}
+      >
+        {label}
+      </NavLink>
+    ))
 
   return (
     <div className="app-shell">
       <header className="topbar">
-        <a className="brand" href="/" aria-label="Valdemation Society, início">
+        <NavLink
+          aria-label="Valdemation Society, início"
+          className="brand"
+          to="/admin"
+        >
           <strong className="brand-initials">V.S</strong>
-        </a>
+        </NavLink>
 
         <nav className="desktop-navigation" aria-label="Navegação principal">
           {renderNavigationItems()}
         </nav>
 
         <div className="topbar-actions">
-          <span className="version-badge">v0.1.0 · Fundação</span>
+          <span className="version-badge">Área administrativa</span>
           <button
             aria-controls="mobile-navigation"
             aria-expanded={isMobileMenuOpen}
@@ -83,14 +74,14 @@ export function AppLayout({ children }: AppLayoutProps) {
             id="mobile-navigation"
           >
             <p className="mobile-sidebar-heading">Navegação</p>
-            <nav aria-label="Navegação móvel">
-              {renderNavigationItems(() => setIsMobileMenuOpen(false))}
-            </nav>
+            <nav aria-label="Navegação móvel">{renderNavigationItems()}</nav>
           </aside>
         </>
       )}
 
-      <main className="app-content">{children}</main>
+      <main className="app-content">
+        <Outlet />
+      </main>
     </div>
   )
 }
