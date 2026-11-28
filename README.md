@@ -1,6 +1,6 @@
-# Valde Wiki
+# Valdemation Society
 
-Estrutura inicial da plataforma Valde Wiki, organizada como monorepo npm:
+Estrutura inicial da plataforma Valdemation Society, organizada como monorepo npm:
 
 - `client/`: interface React + TypeScript + Vite.
 - `server/`: API Node.js + Express + TypeScript.

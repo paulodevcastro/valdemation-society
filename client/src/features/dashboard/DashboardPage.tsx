@@ -24,7 +24,7 @@ export function DashboardPage() {
       <div className="page-heading">
         <div>
           <p className="eyebrow">Bem-vindo à fundação do projeto</p>
-          <h1>Valde Wiki</h1>
+          <h1>Valdemation Society</h1>
           <p className="page-description">
             A estrutura inicial está pronta para receber as próximas
             funcionalidades da plataforma.

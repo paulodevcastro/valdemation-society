@@ -12,7 +12,7 @@
 
 .eyebrow {
   margin: 0 0 10px;
-  color: var(--color-green-dark);
+  color: var(--color-primary);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -21,8 +21,9 @@
 
 .page-heading h1 {
   margin: 0;
-  font-family: 'Montserrat', sans-serif;
-  font-size: clamp(30px, 4vw, 42px);
+  font-family: var(--font-brand);
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 400;
   letter-spacing: -0.04em;
 }
 
@@ -35,10 +36,10 @@
 
 .foundation-label {
   padding: 9px 12px;
-  border: 1px solid #d5e7b9;
+  border: 1px solid var(--color-highlight);
   border-radius: 999px;
-  background: #f4f9eb;
-  color: var(--color-green-dark);
+  background: var(--color-highlight-soft);
+  color: var(--color-ink);
   font-size: 12px;
   white-space: nowrap;
 }
@@ -48,9 +49,9 @@
   align-items: flex-start;
   gap: 12px;
   padding: 16px;
-  border: 1px solid #e3ebd8;
+  border: 1px solid var(--color-border);
   border-radius: 12px;
-  background: #fff;
+  background: var(--color-surface);
 }
 
 .notice-icon {
@@ -60,13 +61,14 @@
   flex: 0 0 auto;
   place-items: center;
   border-radius: 50%;
-  background: var(--color-green);
+  background: var(--color-accent);
+  color: var(--color-surface);
   font-size: 13px;
   font-weight: 700;
 }
 
 .setup-notice p {
-  color: #4d594f;
+  color: var(--color-muted);
   font-size: 13px;
   line-height: 1.6;
 }
@@ -93,7 +95,7 @@
   padding: 20px;
   border: 1px solid var(--color-border);
   border-radius: 14px;
-  background: #fff;
+  background: var(--color-surface);
 }
 
 .card-icon {
@@ -102,15 +104,15 @@
   height: 38px;
   place-items: center;
   border-radius: 11px;
-  background: #eef7df;
-  color: var(--color-green-dark);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
   font-size: 20px;
 }
 
 .card-status {
   display: inline-block;
   margin: 20px 0 8px;
-  color: var(--color-green-dark);
+  color: var(--color-accent);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.04em;

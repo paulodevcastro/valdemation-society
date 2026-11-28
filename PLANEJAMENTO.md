@@ -1,8 +1,8 @@
-# Valde Wiki — Planejamento da plataforma
+# Valdemation Society — Planejamento da plataforma
 
 ## 1. Visão do produto
 
-**Valde Wiki** é uma plataforma de aprendizagem e acompanhamento rotineiro sobre história, geografia, H.C.P. e curiosidades políticas do Brasil e do mundo. O conteúdo será apresentado em postagens e em um globo interativo com acontecimentos vinculados a lugares e organizados cronologicamente.
+**Valdemation Society** é uma plataforma de aprendizagem e acompanhamento rotineiro sobre história, geografia, História da Cultura Pernambucana (H.C.P.) e curiosidades políticas do Brasil e do mundo. O conteúdo será apresentado em postagens e em um globo interativo com acontecimentos vinculados a lugares e organizados cronologicamente.
 
 ### Objetivos
 
@@ -17,18 +17,25 @@
 - **Internauta autenticado:** além de navegar, comenta, interage e envia sugestões.
 - **Administrador:** gerencia conteúdo, configurações, usuários e moderação.
 
-> H.C.P. será mantido como categoria editorial no planejamento. A expansão da sigla deve ser definida pelo responsável pelo conteúdo antes da configuração final das categorias.
+> H.C.P. corresponde a História da Cultura Pernambucana e será tratado como categoria editorial própria.
 
 ## 2. Identidade visual
 
 | Uso | Cor |
 |---|---|
-| Fundo claro | Branco `#f8f8f8` |
-| Realces e ações | Verde `#abdd4f` |
-| Elementos de apoio e estados ativos | Verde escuro `#4c8046` |
-| Texto principal e contraste | Preto `#111111` |
+| Fundo principal (papel/cartografia) | Papel `#f4f0e7` |
+| Superfícies de cartões e navegação | Marfim `#fffcf7` |
+| Texto principal | Tinta `#26231f` |
+| Navegação e elementos de mapa | Azul cartográfico `#29465b` |
+| Destaques editoriais | Terracota `#a64e3c` |
+| Detalhes e etiquetas | Dourado antigo `#b88a3d` |
+| Texto secundário | Cinza quente `#6d665c` |
+| Bordas | Areia `#ded6c9` |
 
-- **Títulos:** Montserrat.
+A paleta editorial combina tons de papel e tinta, referências visuais a mapas históricos e um acento terracota inspirado em materiais e arquitetura pernambucanos. O azul mantém a navegação institucional e equilibrada para temas históricos e políticos; o dourado é reservado a detalhes, sem substituir cores de texto de alto contraste.
+
+- **Títulos da marca e do dashboard:** Playwrite FR Trad.
+- **Demais títulos:** Montserrat.
 - **Descrições e texto corrido:** Lato.
 - **Destaques:** Lato Bold.
 - Usar contraste acessível, foco visível, estados de interação distinguíveis e layouts responsivos.
@@ -143,7 +150,7 @@ Aplicar chaves estrangeiras, índices para filtros e ordenação, validações d
 
 ## 7. Etapas de entrega
 
-1. **Descoberta e decisões:** confirmar expansão de H.C.P., regras de comentários/engajamento, fluxo do primeiro administrador, provedor de mapas, limites de upload e hospedagem.
+1. **Descoberta e decisões:** definir a taxonomia editorial inicial, regras de comentários/engajamento, fluxo do primeiro administrador, provedor de mapas, limites de upload e hospedagem.
 2. **Fundação:** configurar React, Node.js e PostgreSQL, ambientes, migrações, lint/testes, layout responsivo e identidade visual.
 3. **Conteúdo editorial:** implementar listagem/detalhe de postagens e operações administrativas de publicação e imagens.
 4. **Globo:** cadastrar acontecimentos, apresentar mapa e linha do tempo, implementar ordenação cronológica e filtros combinados.
@@ -164,7 +171,7 @@ Aplicar chaves estrangeiras, índices para filtros e ordenação, validações d
 
 ## 9. Decisões pendentes antes do desenvolvimento
 
-- Expansão desejada para **H.C.P.** e taxonomia editorial inicial.
+- Taxonomia editorial inicial e organização dos conteúdos de **H.C.P.**.
 - Biblioteca cartográfica, fonte dos mapas e necessidade de delimitação geográfica interativa por estado/região.
 - Estratégia de sessão/autenticação e procedimento seguro de provisionamento do primeiro administrador.
 - Limites e armazenamento para imagens; necessidade de redimensionamento/otimização.

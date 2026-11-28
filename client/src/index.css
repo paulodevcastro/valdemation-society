@@ -1,18 +1,24 @@
 :root {
   font-family: 'Lato', sans-serif;
-  color: #111111;
-  background: #f8f8f8;
+  --font-brand: 'Playwrite FR Trad', cursive;
+  color: var(--color-ink);
+  background: var(--color-background);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --color-background: #f8f8f8;
-  --color-green: #abdd4f;
-  --color-green-dark: #4c8046;
-  --color-ink: #111111;
-  --color-muted: #657067;
-  --color-border: #e2e8de;
+  --color-background: #f4f0e7;
+  --color-surface: #fffcf7;
+  --color-surface-alt: #eee8dd;
+  --color-ink: #26231f;
+  --color-muted: #6d665c;
+  --color-border: #ded6c9;
+  --color-primary: #29465b;
+  --color-primary-soft: #e6ecee;
+  --color-accent: #a64e3c;
+  --color-highlight: #b88a3d;
+  --color-highlight-soft: #f3ebd9;
 }
 
 * {
@@ -36,6 +42,6 @@ a {
 
 button:focus-visible,
 a:focus-visible {
-  outline: 3px solid var(--color-green-dark);
+  outline: 3px solid var(--color-primary);
   outline-offset: 3px;
 }

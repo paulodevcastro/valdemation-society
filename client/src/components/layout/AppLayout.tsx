@@ -44,11 +44,8 @@ export function AppLayout({ children }: AppLayoutProps) {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <a className="brand" href="/" aria-label="Valde Wiki, início">
-          <span className="brand-mark" aria-hidden="true">
-            V
-          </span>
-          <strong>Valde Wiki</strong>
+        <a className="brand" href="/" aria-label="Valdemation Society, início">
+          <strong className="brand-initials">V.S</strong>
         </a>
 
         <nav className="desktop-navigation" aria-label="Navegação principal">

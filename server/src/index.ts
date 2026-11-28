@@ -11,7 +11,7 @@ app.use(express.json({ limit: '1mb' }))
 app.use('/api/v1/health', healthRouter)
 
 const server = app.listen(env.port, () => {
-  console.log(`Valde Wiki API listening on http://localhost:${env.port}`)
+  console.log(`Valdemation Society API listening on http://localhost:${env.port}`)
 })
 
 function shutdown() {
